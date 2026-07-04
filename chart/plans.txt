@@ -1,0 +1,10 @@
+AURA/
+│
+├── main.py
+├── brain/
+├── memory/
+├── voice/
+├── vision/
+├── movement/
+├── config/
+└── assets/

@@ -1,0 +1,22 @@
+AURA/
+│
+├── main.py
+│
+├── brain/
+│   ├── __init__.py
+│   ├── core.py
+│   ├── state.py
+│   ├── reasoning.py
+│   ├── planner.py
+│   ├── decision.py
+│   ├── reflection.py
+│   ├── llm.py
+│   └── prompts.py
+│
+├── memory/
+│
+├── skills/
+│
+├── config/
+│
+└── assets/

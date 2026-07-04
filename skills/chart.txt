@@ -1,0 +1,14 @@
+AURA/
+│
+├── brain/
+├── voice/
+├── skills/
+│   ├── __init__.py
+│   ├── manager.py
+│   ├── app.py
+│   ├── calculator.py
+│   ├── files.py
+│   ├── browser.py
+│   └── search.py
+│
+├── main.py

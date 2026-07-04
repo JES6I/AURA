@@ -1,0 +1,15 @@
+User
+  │
+  ▼
+Brain
+  │
+  ├── State
+  ├── Memory
+  ├── Reasoning
+  ├── Planner
+  ├── Decision
+  ├── Skills
+  └── LLM
+       │
+       ▼
+Response

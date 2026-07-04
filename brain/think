@@ -1,0 +1,10 @@
+{
+    "response": "Sure, I'll open VS Code.",
+    "action": "open_app",
+    "parameters": {
+        "app": "code"
+    },
+    "memory": [
+        "User prefers VS Code."
+    ]
+}

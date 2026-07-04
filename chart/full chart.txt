@@ -1,0 +1,52 @@
+AURA/
+│
+├── main.py                 # Entry point
+│
+├── brain/
+│   ├── __init__.py
+│   ├── core.py             # Main brain controller
+│   ├── llm.py              # Local API interface
+│   ├── reasoning.py
+│   ├── planner.py
+│   ├── decision.py
+│   ├── reflection.py
+│   ├── state.py
+│   └── prompts.py
+│
+├── memory/
+│   ├── short_term.py
+│   ├── long_term.py
+│   ├── episodic.py
+│   ├── semantic.py
+│   └── database.py
+│
+├── voice/
+│   ├── listener.py
+│   ├── speaker.py
+│   └── wakeword.py
+│
+├── vision/
+│   ├── camera.py
+│   ├── detector.py
+│   └── image_ai.py
+│
+├── movement/
+│   ├── controller.py
+│   ├── navigation.py
+│   └── safety.py
+│
+├── skills/
+│   ├── search.py
+│   ├── weather.py
+│   ├── calculator.py
+│   ├── coding.py
+│   └── manager.py
+│
+├── config/
+│   ├── settings.py
+│   ├── personality.json
+│   └── prompts.json
+│
+├── assets/
+│
+└── logs/
